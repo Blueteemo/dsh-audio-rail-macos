@@ -1,6 +1,6 @@
 {
   "name": "dsh-audio-rail-macos",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "让 DSH 会话页右侧的锚点跟着 Mac 上播放的音乐律动：12 段真实频谱，只改长度、不覆盖锚点原有状态。macOS 14.2+，首次运行需授予「音频录制」权限。",
   "license": "MIT",
